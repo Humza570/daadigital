@@ -88,10 +88,6 @@ with automatic commission deduction and seller payout system.
 | Database | MySQL |
 | Deployment | cPanel / WHM |
 
-## 🌐 Live
-
-[daadigital.com](https://daadigital.com/)
-
 ## Developer
 
 **Humza Yousaf** — Laravel Developer  
